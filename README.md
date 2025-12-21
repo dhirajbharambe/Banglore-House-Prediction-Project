@@ -79,7 +79,7 @@ prediction utilities for both UI and API.
 
 - **Needful people, can choose the right house by using this system.**
   
--  **Output Screenshot:(Screenshots/BHP_output)**
+- ![Output Screenshot](Screenshots/BHP_output.png)
 
 
 
@@ -140,6 +140,7 @@ hold‑out to make more robust model.**
 
 ### License:
 Recommend MIT or Apache‑2.0.
+
 
 
 
